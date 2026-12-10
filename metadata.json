@@ -1,0 +1,8 @@
+{
+  "name": "REA Inspector",
+  "description": "On-device Reverse Engineer Anything workbench for inspecting APKs, DEX bytecode, AXML manifests, ELF/PE/WASM/ASAR binaries, JavaScript, HAR captures, strings, symbols, and hex offsets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

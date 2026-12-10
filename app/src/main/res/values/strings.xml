@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">REA Inspector</string>
+    <string name="app_subtitle">Reverse Engineer Anything • On-Device Lab</string>
+
+    <!-- Navigation -->
+    <string name="nav_workbench">Workbench</string>
+    <string name="nav_inspector">Inspector</string>
+    <string name="nav_evidence">Evidence</string>
+    <string name="nav_doctor">Doctor</string>
+
+    <!-- Workbench -->
+    <string name="workbench_hero_title">Reverse Engineer Anything</string>
+    <string name="workbench_hero_desc">Complete on-device analysis for APK, DEX, AXML, ARSC, ELF, PE, .NET, Mach-O, WASM, ASAR, SQLite, JS, HAR &amp; Web targets.</string>
+    <string name="action_pick_file">Open Binary / APK / DB / File</string>
+    <string name="action_inspect_self">Inspect Host APK</string>
+    <string name="action_paste_source">Code / HAR / Hex</string>
+    <string name="action_inspect_url">Inspect Web URL</string>
+    <string name="action_diff_sessions">Compare Two Targets</string>
+    <string name="section_recent_sessions">Recent Inspection Sessions</string>
+    <string name="empty_sessions_title">No Targets Inspected Yet</string>
+    <string name="empty_sessions_desc">Pick any .apk, .dex, .so, .exe, .dll, .dylib, .wasm, .asar, .sqlite, .js, .map, or .har file, or inspect a live Web URL.</string>
+    <string name="action_clear_history">Clear History</string>
+    <string name="action_open_session">Open</string>
+    <string name="action_delete_session">Delete</string>
+
+    <!-- Dialogs -->
+    <string name="paste_dialog_title">Inspect Raw Source or Hex</string>
+    <string name="paste_name_label">Target Name (e.g. bundle.js, capture.har)</string>
+    <string name="paste_content_label">Paste JavaScript, SourceMap, HAR JSON, or Hex Bytes</string>
+    <string name="url_dialog_title">Inspect Live Web URL</string>
+    <string name="url_input_label">Target URL (https://example.com)</string>
+    <string name="diff_dialog_title">Target Binary &amp; Symbol Diff</string>
+    <string name="diff_select_left">Baseline Target (Left)</string>
+    <string name="diff_select_right">Comparison Target (Right)</string>
+    <string name="action_run_diff">Run Diff</string>
+    <string name="action_analyze">Analyze Target</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Inspector -->
+    <string name="inspector_empty_title">No Active Target</string>
+    <string name="inspector_empty_desc">Select a binary, APK, database, or URL from the Workbench to begin structural inspection.</string>
+    <string name="action_go_workbench">Go to Workbench</string>
+    <string name="inspector_back_parent">Back to Container</string>
+    <string name="tab_overview">Overview</string>
+    <string name="tab_structure">Structure</string>
+    <string name="tab_decompile">Disasm / CFG</string>
+    <string name="tab_symbols">Symbols &amp; Xrefs</string>
+    <string name="tab_strings">Strings</string>
+    <string name="tab_hex">Hex &amp; Patch</string>
+    <string name="tab_console">Tools Console</string>
+    <string name="search_placeholder">Filter symbols, xrefs, strings, resources, or entries…</string>
+    <string name="pin_evidence">Pin Evidence</string>
+    <string name="pinned_snackbar">Pinned finding to Evidence Log</string>
+    <string name="drill_into_entry">Inspect Entry</string>
+    <string name="jump_to_hex">Hex</string>
+    <string name="find_xrefs">Xrefs</string>
+    <string name="hex_jump_offset">Jump Offset (hex, e.g. 0x100)</string>
+    <string name="hex_jump_btn">Go</string>
+    <string name="hex_prev_page">Prev 512B</string>
+    <string name="hex_next_page">Next 512B</string>
+    <string name="patch_hex_label">Patch Hex Bytes at Current Offset (e.g. 90 90)</string>
+    <string name="action_apply_patch">Apply Patch</string>
+    <string name="action_export_patched">Export Patched</string>
+    <string name="console_prompt_label">Run REA Tool (e.g. find_xrefs, decompile_method, read_bytes 0x0 64)</string>
+    <string name="action_run_tool">Run</string>
+
+    <!-- Evidence -->
+    <string name="evidence_title">Evidence &amp; Provenance Log</string>
+    <string name="evidence_subtitle">Grounded findings, recovered structures, limitations, and pinned artifacts.</string>
+    <string name="action_copy_markdown">Copy Markdown</string>
+    <string name="action_copy_json">Copy JSON</string>
+    <string name="action_share_report">Share Report</string>
+    <string name="section_observed_evidence">Observed Evidence</string>
+    <string name="section_pinned_artifacts">Pinned Artifacts</string>
+    <string name="section_limitations">Analysis Limitations &amp; Unknowns</string>
+    <string name="copied_snackbar">Copied to clipboard</string>
+
+    <!-- Doctor -->
+    <string name="doctor_title">REA Doctor &amp; Engine Matrix</string>
+    <string name="doctor_subtitle">On-device capability diagnostics replacing desktop MCP bridges.</string>
+    <string name="section_engines">Active Local Parsers</string>
+    <string name="section_device_runtime">Android Runtime Telemetry</string>
+    <string name="section_tool_catalog">REA Tool Family Mapping</string>
+
+    <!-- Labels -->
+    <string name="label_format">Format</string>
+    <string name="label_size">Size</string>
+    <string name="label_entropy">Entropy</string>
+    <string name="label_sha256">SHA-256</string>
+    <string name="status_analyzing">Analyzing target…</string>
+    <string name="status_ready">Ready</string>
+</resources>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">REA Inspector</string>
+    <string name="app_subtitle">الهندسة العكسية الشاملة • تحليل محلي على الجهاز</string>
+
+    <!-- Navigation -->
+    <string name="nav_workbench">المعمل</string>
+    <string name="nav_inspector">الفاحص</string>
+    <string name="nav_evidence">الأدلة</string>
+    <string name="nav_doctor">التشخيص</string>
+
+    <!-- Workbench -->
+    <string name="workbench_hero_title">الهندسة العكسية لأي ملف</string>
+    <string name="workbench_hero_desc">فحص متكامل لملفات APK و DEX و AXML و ARSC و ELF و PE و .NET و Mach-O و WASM و ASAR و SQLite و JS و HAR والويب.</string>
+    <string name="action_pick_file">فتح ملف ثنائي / APK / قاعدة بيانات</string>
+    <string name="action_inspect_self">فحص حزمة التطبيق</string>
+    <string name="action_paste_source">كود / HAR / Hex</string>
+    <string name="action_inspect_url">فحص رابط ويب</string>
+    <string name="action_diff_sessions">مقارنة هدفين (Diff)</string>
+    <string name="section_recent_sessions">جلسات الفحص الأخيرة</string>
+    <string name="empty_sessions_title">لا توجد ملفات مفحوصة بعد</string>
+    <string name="empty_sessions_desc">اختر أي ملف ثنائي أو APK أو SQLite أو JS، أو افحص رابط ويب أو حزمة التطبيق مباشرة.</string>
+    <string name="action_clear_history">مسح السجل</string>
+    <string name="action_open_session">فتح</string>
+    <string name="action_delete_session">حذف</string>
+
+    <!-- Dialogs -->
+    <string name="paste_dialog_title">فحص نص برمجي أو بايتات Hex</string>
+    <string name="paste_name_label">اسم الهدف (مثل bundle.js أو capture.har)</string>
+    <string name="paste_content_label">الصق كود JavaScript أو SourceMap أو HAR أو Hex</string>
+    <string name="url_dialog_title">فحص رابط ويب مباشر</string>
+    <string name="url_input_label">الرابط (https://example.com)</string>
+    <string name="diff_dialog_title">مقارنة البايتات والرموز (Diff)</string>
+    <string name="diff_select_left">الهدف الأساسي (Left)</string>
+    <string name="diff_select_right">هدف المقارنة (Right)</string>
+    <string name="action_run_diff">تنفيذ المقارنة</string>
+    <string name="action_analyze">تحليل الهدف</string>
+    <string name="action_cancel">إلغاء</string>
+
+    <!-- Inspector -->
+    <string name="inspector_empty_title">لا يوجد هدف نشط</string>
+    <string name="inspector_empty_desc">اختر ملفاً أو رابطاً من المعمل لبدء الفحص البنيوي والتفكيك.</string>
+    <string name="action_go_workbench">الانتقال إلى المعمل</string>
+    <string name="inspector_back_parent">العودة إلى الحاوية</string>
+    <string name="tab_overview">ملخص</string>
+    <string name="tab_structure">البنية</string>
+    <string name="tab_decompile">التفكيك / CFG</string>
+    <string name="tab_symbols">الرموز و Xrefs</string>
+    <string name="tab_strings">النصوص</string>
+    <string name="tab_hex">Hex والتعديل</string>
+    <string name="tab_console">وحدة الأدوات</string>
+    <string name="search_placeholder">تصفية الرموز أو المراجع أو النصوص أو الموارد…</string>
+    <string name="pin_evidence">تثبيت كدليل</string>
+    <string name="pinned_snackbar">تم تثبيت النتيجة في سجل الأدلة</string>
+    <string name="drill_into_entry">فحص العنصر</string>
+    <string name="jump_to_hex">Hex</string>
+    <string name="find_xrefs">مراجع</string>
+    <string name="hex_jump_offset">الانتقال للإزاحة (hex مثل 0x100)</string>
+    <string name="hex_jump_btn">انتقال</string>
+    <string name="hex_prev_page">512B السابق</string>
+    <string name="hex_next_page">512B التالي</string>
+    <string name="patch_hex_label">تعديل بايتات Hex عند الإزاحة الحالية (مثل 90 90)</string>
+    <string name="action_apply_patch">تطبيق التعديل</string>
+    <string name="action_export_patched">تصدير المعدّل</string>
+    <string name="console_prompt_label">تشغيل أداة REA (مثل find_xrefs أو decompile_method)</string>
+    <string name="action_run_tool">تشغيل</string>
+
+    <!-- Evidence -->
+    <string name="evidence_title">سجل الأدلة والمصادر</string>
+    <string name="evidence_subtitle">النتائج الموثقة والبنى المستخرجة والقيود والعناصر المثبتة.</string>
+    <string name="action_copy_markdown">نسخ Markdown</string>
+    <string name="action_copy_json">نسخ JSON</string>
+    <string name="action_share_report">مشاركة التقرير</string>
+    <string name="section_observed_evidence">الأدلة المرصودة</string>
+    <string name="section_pinned_artifacts">العناصر المثبتة</string>
+    <string name="section_limitations">قيود التحليل والمجهولات</string>
+    <string name="copied_snackbar">تم النسخ إلى الحافظة</string>
+
+    <!-- Doctor -->
+    <string name="doctor_title">تشخيص REA ومحركات التحليل</string>
+    <string name="doctor_subtitle">فحص قدرات التحليل المحلية على نظام أندرويد.</string>
+    <string name="section_engines">المحركات المحلية النشطة</string>
+    <string name="section_device_runtime">معلومات بيئة أندرويد</string>
+    <string name="section_tool_catalog">خريطة أدوات REA</string>
+
+    <!-- Labels -->
+    <string name="label_format">الصيغة</string>
+    <string name="label_size">الحجم</string>
+    <string name="label_entropy">الإنتروبيا</string>
+    <string name="label_sha256">SHA-256</string>
+    <string name="status_analyzing">جارٍ تحليل الهدف…</string>
+    <string name="status_ready">جاهز</string>
+</resources>
